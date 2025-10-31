@@ -1,4 +1,4 @@
-# TODO: 題目名稱
+# 字串數列
 
 <!-- \begin{figure}[h]
 \centering
@@ -6,18 +6,36 @@
 \caption{TODO: 圖片說明}
 \end{figure} -->
 
-TODO: 題目敘述
+有一字串數列 $\langle S \rangle$，規律如下
+
+$$
+S_N =
+\begin{cases}
+ & \text{"A"} \quad \text{if N = }1 \\
+ & \text{"C"} \quad \text{if N = }2 \\
+ & \text{"B" + } S_{N-2} \text{ + "A" + } S_{N-1} \text{ + "D"} \quad \text{if N}\ge 3
+\end{cases}
+$$
+
+今天給你 $N, l, r$
+
+求字串 $S_N$ 的區間 $[l, r]$ 中 $A, B, C, D$ 各出現幾次
 
 \clearpage
 
 ## 輸入
-TODO: 輸入說明
+第一行輸入二正整數 $N$ $K$
 
 ## 輸出
-TODO: 輸出說明
+輸出四個非負整數 $A$ $B$ $C$ $D$，中間由空格分別，行末無空格且換行
+
+個別代表著 $S_N$ 的區間 $[l, r]$ 中 $A, B, C, D$ 各出現幾次
 
 ## 輸入限制
- - TODO: 輸入限制
+ - $1 \le N \le 10^5$
+ - $1 \le l \le r \le \lvert S_N \rvert$
+
+ 註: $\lvert S \rvert$ 代表著字串 $S$ 的長度
 
 ## 子任務
 \subtasks
