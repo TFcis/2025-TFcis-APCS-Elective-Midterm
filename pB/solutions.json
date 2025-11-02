@@ -1,5 +1,8 @@
 {
 	"sol.cpp": {
 		"verdict": "model_solution"
+	},
+	"sol2.cpp": {
+		"verdict": "correct"
 	}
 }

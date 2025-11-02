@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 #include "testlib.h"
 using namespace std;
-const int w[7][5] = {
+const int ww[7][5] = {
 	{0, 1, 1, 1, 0},
 	{1, 0, 8, 0, 1},
 	{1, 0, 0, 0, 0},
@@ -18,20 +18,24 @@ int main(int argc, char* argv[]) {
     for(int i = 1; i <= n; i++) for(int j = 1; j <= m; j++)
         v[i][j] = inf.readInt();
     int W = ouf.readInt();
-    int X = ouf.readInt(), Y = ouf.readInt();
-    X -= 3, Y -= 2;
     int w = ans.readInt();
     if(W != w) {
         quit(_wa, "Participant's ans the best.");
         return 0;
     }
+    if(W == -1) {
+        quit(_ok, "orz\n");
+        return 0;
+    }
+    int X = ouf.readInt(), Y = ouf.readInt();
+    X -= 3, Y -= 2;
     int sum = 0;
     for(int i = 0; i < 7; i++) for(int j = 0; j < 5; j++) {
         if(X+i < 0 || X+i > n || Y+j < 0 || Y+j > m) {
             quit(_wa, "Paritcipant's magic will run out of the map.");
             return 0;
         }
-        sum += v[X+i][Y+j] * w[i][j];
+        sum += v[X+i][Y+j] * ww[i][j];
     }
     if(sum != W) {
         quit(_wa, "Participant is HuLan ing!");
