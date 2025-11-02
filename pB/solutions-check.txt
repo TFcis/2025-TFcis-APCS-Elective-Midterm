@@ -1,0 +1,100 @@
+sol.cpp
+solution            compile[WARN]
+checker             compile[WARN]
+0-01                sol[OK]    0.008     check[OK]        1  [Correct]               orz
+0-02                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-01                sol[OK]    0.012     check[OK]        1  [Correct]               orz
+1-02                sol[OK]    0.008     check[OK]        1  [Correct]               orz
+1-03                sol[OK]    0.008     check[OK]        1  [Correct]               orz
+1-04                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-05                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-06                sol[OK]    0.008     check[OK]        1  [Correct]               orz
+1-07                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-08                sol[OK]    0.012     check[OK]        1  [Correct]               orz
+1-09                sol[OK]    0.012     check[OK]        1  [Correct]               orz
+1-10                sol[OK]    0.012     check[OK]        1  [Correct]               orz
+1-11                sol[OK]    0.010     check[OK]        1  [Correct]               orz
+1-12                sol[OK]    0.009     check[OK]        1  [Correct]               orz
+1-13                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-14                sol[OK]    0.010     check[OK]        1  [Correct]               orz
+1-15                sol[OK]    0.008     check[OK]        1  [Correct]               orz
+2-01                sol[OK]    0.051     check[OK]        1  [Correct]               orz
+2-02                sol[OK]    0.053     check[OK]        1  [Correct]               orz
+2-03                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+2-04                sol[OK]    0.049     check[OK]        1  [Correct]               orz
+2-05                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+3-01                sol[OK]    0.064     check[OK]        1  [Correct]               orz
+3-02                sol[OK]    0.066     check[OK]        1  [Correct]               orz
+3-03                sol[OK]    0.064     check[OK]        1  [Correct]               orz
+3-04                sol[OK]    0.061     check[OK]        1  [Correct]               orz
+3-05                sol[OK]    0.062     check[OK]        1  [Correct]               orz
+3-06                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+3-07                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+3-08                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+3-09                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+3-10                sol[OK]    0.052     check[OK]        1  [Correct]               orz
+3-11                sol[OK]    0.057     check[OK]        1  [Correct]               orz
+3-12                sol[OK]    0.057     check[OK]        1  [Correct]               orz
+3-13                sol[OK]    0.056     check[OK]        1  [Correct]               orz
+3-14                sol[OK]    0.055     check[OK]        1  [Correct]               orz
+3-15                sol[OK]    0.053     check[OK]        1  [Correct]               orz
+samples             [2/2 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+7times5             [15/15 tests]  [Correct]             [20/20 pts]    [match with expected]             1-01
+wpos                [5/5 tests]    [Correct]             [33/33 pts]    [match with expected]             2-01
+full                [15/15 tests]  [Correct]             [47/47 pts]    [match with expected]             3-01
+
+Subtask summary
+100/100 pts
+
+Finished.
+
+sol2.cpp
+solution            compile[WARN]
+checker             compile[WARN]
+0-01                sol[OK]    0.009     check[OK]        1  [Correct]               orz
+0-02                sol[OK]    0.012     check[OK]        1  [Correct]               orz
+1-01                sol[OK]    0.010     check[OK]        1  [Correct]               orz
+1-02                sol[OK]    0.009     check[OK]        1  [Correct]               orz
+1-03                sol[OK]    0.008     check[OK]        1  [Correct]               orz
+1-04                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-05                sol[OK]    0.009     check[OK]        1  [Correct]               orz
+1-06                sol[OK]    0.010     check[OK]        1  [Correct]               orz
+1-07                sol[OK]    0.008     check[OK]        1  [Correct]               orz
+1-08                sol[OK]    0.008     check[OK]        1  [Correct]               orz
+1-09                sol[OK]    0.012     check[OK]        1  [Correct]               orz
+1-10                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-11                sol[OK]    0.009     check[OK]        1  [Correct]               orz
+1-12                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-13                sol[OK]    0.011     check[OK]        1  [Correct]               orz
+1-14                sol[OK]    0.010     check[OK]        1  [Correct]               orz
+1-15                sol[OK]    0.009     check[OK]        1  [Correct]               orz
+2-01                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+2-02                sol[OK]    0.052     check[OK]        1  [Correct]               orz
+2-03                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+2-04                sol[OK]    0.054     check[OK]        1  [Correct]               orz
+2-05                sol[OK]    0.049     check[OK]        1  [Correct]               orz
+3-01                sol[OK]    0.064     check[OK]        1  [Correct]               orz
+3-02                sol[OK]    0.065     check[OK]        1  [Correct]               orz
+3-03                sol[OK]    0.062     check[OK]        1  [Correct]               orz
+3-04                sol[OK]    0.065     check[OK]        1  [Correct]               orz
+3-05                sol[OK]    0.065     check[OK]        1  [Correct]               orz
+3-06                sol[OK]    0.050     check[OK]        1  [Correct]               orz
+3-07                sol[OK]    0.053     check[OK]        1  [Correct]               orz
+3-08                sol[OK]    0.052     check[OK]        1  [Correct]               orz
+3-09                sol[OK]    0.049     check[OK]        1  [Correct]               orz
+3-10                sol[OK]    0.049     check[OK]        1  [Correct]               orz
+3-11                sol[OK]    0.055     check[OK]        1  [Correct]               orz
+3-12                sol[OK]    0.056     check[OK]        1  [Correct]               orz
+3-13                sol[OK]    0.059     check[OK]        1  [Correct]               orz
+3-14                sol[OK]    0.053     check[OK]        1  [Correct]               orz
+3-15                sol[OK]    0.056     check[OK]        1  [Correct]               orz
+samples             [2/2 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+7times5             [15/15 tests]  [Correct]             [20/20 pts]    [match with expected]             1-01
+wpos                [5/5 tests]    [Correct]             [33/33 pts]    [match with expected]             2-01
+full                [15/15 tests]  [Correct]             [47/47 pts]    [match with expected]             3-01
+
+Subtask summary
+100/100 pts
+
+Finished.
+
