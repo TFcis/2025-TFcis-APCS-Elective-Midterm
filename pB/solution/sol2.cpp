@@ -16,7 +16,7 @@ signed main() {
 	for(int i = 1; i <= n; i++) for(int j = 1; j <= m; j++)
 		cin >> v[i][j];
 	if(n < 7 && m < 5) {
-		cout << "-1\n";
+		cout << "GotoWC\n";
 		return 0;
 	}
 	int mx = -101 * n * m *8;

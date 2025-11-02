@@ -17,14 +17,20 @@ int main(int argc, char* argv[]) {
     vector<vector<int> > v(n+1, vector<int> (m+1));
     for(int i = 1; i <= n; i++) for(int j = 1; j <= m; j++)
         v[i][j] = inf.readInt();
+    string s = ans.readWord();
+    if(s == "GotoWC") {
+        if(ouf.readWord() == s) {
+            quit(_ok, "orz\n");
+            return 0;
+        } else {
+            quit(_wa, "Participant is good at HoLan\n");
+            return 0;
+        }
+    }
     int W = ouf.readInt();
-    int w = ans.readInt();
+    int w = stoi(s);
     if(W != w) {
         quit(_wa, "Participant's ans the best.");
-        return 0;
-    }
-    if(W == -1) {
-        quit(_ok, "orz\n");
         return 0;
     }
     int X = ouf.readInt(), Y = ouf.readInt();
