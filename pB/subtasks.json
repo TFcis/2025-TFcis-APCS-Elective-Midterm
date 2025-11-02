@@ -9,9 +9,21 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "7times5": {
             "index": 1,
-            "score": 100,
+            "score": 20,
+            "text": "$N = 7, M = 5$",
+            "validators": []
+        },
+        "wpos": {
+            "index": 2,
+            "score": 33,
+            "text": "$1 \\le a_{i, j} \\le 100$",
+            "validators": []
+        },
+        "full": {
+            "index": 3,
+            "score": 47,
             "text": "無額外限制",
             "validators": []
         }

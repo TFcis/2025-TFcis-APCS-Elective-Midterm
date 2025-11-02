@@ -2,7 +2,7 @@
 	"contest_name": "TODO: 競賽名稱",
 	"problem_label": "B",
 	"name": "TODO:_English_short_name",
-	"title": "TODO: 題目名稱",
+	"title": "超水魔導術",
 	"memory_limit": 512,
 	"time_limit": 1.0,
 	"type": "Batch",
@@ -18,6 +18,6 @@
 	"score_mode": "max_subtask",
 	"task_type": "Batch",
 	"task_type_params": "{\"task_type_parameters_Batch_compilation\": \"alone\"}",
-	"has_checker": false,
+	"has_checker": true,
 	"score_type": "GroupMin"
 }
