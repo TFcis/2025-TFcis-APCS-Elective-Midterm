@@ -1,11 +1,5 @@
 # 字串數列
 
-<!-- \begin{figure}[h]
-\centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
-
 有一字串數列 $\langle S \rangle$，規律如下
 
 $$
