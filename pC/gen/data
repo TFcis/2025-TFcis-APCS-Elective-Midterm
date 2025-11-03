@@ -1,8 +1,56 @@
-# see https://github.com/ioi-2017/tps/blob/master/docs/README.md#gendata
-# TODO
 @subtask samples
-manual example-1.in
+manual sample-01.in
+manual sample-02.in
+
+@subtask brute
+gen 18 JF7AaUXC
+gen 18 Mt4vomkG
+gen 18 vWuAS2Yy
+gen 18 bAqZG7Ds
+gen 18 pq6X6j4V
+gen 18 Ji5BSDNr
+gen 18 FgudZqDl
+gen 18 EO57XfHV
+gen 18 qX4DD65z
+
+@subtask brute2
+gen 1000 kV3SCgsK
+gen 1000 F0mE0Uzf
+gen 1000 IEPshE6k
+gen 1000 sJyYAQn9
+gen 1000 LxDv8nvV
+gen 1000 u3heo3LK
+gen 1000 43WrnmQD
+gen 1000 M1CZJzLM
+gen 1000 5e2KAotc
+
+@subtask brute3
+gen 1000000 mfjFwFQx
+gen 1000000 Nzw7dres
+gen 1000000 PExhlybh
+gen 1000000 Cw8TKhNy
+gen 1000000 giBjecpq
+gen 1000000 jtMuFejU
+gen 1000000 ufnfN7m2
+gen 1000000 GIYjX9xC
+gen 1000000 whsfGEl8
 
 @subtask full
-gen	20
-gen	30
+gen 5VmBoFUS
+gen 9xv6lUZb
+gen WBuYmxIu
+gen A1wYzeyu
+gen CrBz6rnj
+gen QL3peG2S
+gen cZ8IRmkA
+gen gXURa3Os
+gen wQSxkmr1
+gen KkBp5qwL
+gen dL3WkB4F
+gen ajXrndS5
+gen 8Ye3sgfW
+gen C5BFO7E9
+gen fGgiFsUo
+gen Y8TuzRjE
+gen 7xyPpgO9
+gen p7qCsUtv

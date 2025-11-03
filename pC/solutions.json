@@ -1,5 +1,14 @@
 {
-	"correct.cpp": {
+	"sol.cpp": {
 		"verdict": "model_solution"
+	},
+	"brute.cpp": {
+		"verdict": "time_limit",
+		"except": {
+			"samples": "correct",
+			"brute": "correct",
+			"brute2": "correct",
+			"brute3": "correct"
+		}
 	}
 }
