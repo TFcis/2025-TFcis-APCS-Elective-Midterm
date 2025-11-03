@@ -4,46 +4,69 @@ manual sample-2.in
 manual sample-3.in
 
 @subtask ez
-gen 4 z6Q7bSyy
-gen 4 Ar7wv1Oe
-gen 4 HAJiwDp1
-gen 4 RxnBF1yT
-gen 4 vEEMBn4u
-gen 4 PvH2SjhC
-gen 4 HsXBVisW
-gen 4 401LrlW7
-gen 4 ak2SxqKU
-gen 4 I3hdU6Da
-gen 4 VWjRAv8Q
-gen 4 5AHDta4c
-gen 4 vfsyp38Q
-gen 4 PooXGvuO
-gen 4 CvJvl1Wy
-gen 4 1extOY3K
-gen 4 K8pcTyRA
-gen 4 PLiE7qVK
-gen 4 OHh4Ny5d
-gen 4 aPWL2uFF
-gen 3 bz7AmkYv
-gen 3 kgaqIe4X
-gen 3 MY5moHLr
-gen 3 LwtsgdbX
-gen 3 0Im1TMKO
-gen 3 1o0TUVrd
-gen 3 QCiuBoSx
-gen 3 iEBfRoV0
-gen 3 S0HJmy9d
-gen 3 sauJcZrA
-gen 3 x2kfTcfi
-gen 3 JFahciKH
-gen 3 l2aKw96c
-gen 3 WZrpeg6Y
-gen 3 q2ZToShb
-gen 3 ln8byn14
-gen 3 sm63GMby
-gen 3 QmmM1EBO
-gen 3 J34v9YsY
-gen 3 Yp2RqQa4
+manual sample-1.in
+manual sample-2.in
+gen2 4 1 1 
+gen2 4 1 2 
+gen2 4 1 3 
+gen2 4 1 4 
+gen2 4 1 5 
+gen2 4 1 6 
+gen2 4 1 7 
+gen2 4 1 8 
+gen2 4 1 9 
+gen2 4 2 2 
+gen2 4 2 3 
+gen2 4 2 4 
+gen2 4 2 5 
+gen2 4 2 6 
+gen2 4 2 7 
+gen2 4 2 8 
+gen2 4 2 9 
+gen2 4 3 3 
+gen2 4 3 4 
+gen2 4 3 5 
+gen2 4 3 6 
+gen2 4 3 7 
+gen2 4 3 8 
+gen2 4 3 9 
+gen2 4 4 4 
+gen2 4 4 5 
+gen2 4 4 6 
+gen2 4 4 7 
+gen2 4 4 8 
+gen2 4 4 9 
+gen2 4 5 5 
+gen2 4 5 6 
+gen2 4 5 7 
+gen2 4 5 8 
+gen2 4 5 9 
+gen2 4 6 6 
+gen2 4 6 7 
+gen2 4 6 8 
+gen2 4 6 9 
+gen2 4 7 7 
+gen2 4 7 8 
+gen2 4 7 9 
+gen2 4 8 8 
+gen2 4 8 9 
+gen2 4 9 9 
+gen2 3 1 1 
+gen2 3 1 2 
+gen2 3 1 3 
+gen2 3 1 4 
+gen2 3 1 5 
+gen2 3 2 2 
+gen2 3 2 3 
+gen2 3 2 4 
+gen2 3 2 5 
+gen2 3 3 3 
+gen2 3 3 4 
+gen2 3 3 5 
+gen2 3 4 4 
+gen2 3 4 5 
+gen2 3 5 5 
+
 
 @subtask brute
 gen 20 Tf0GRvCW
