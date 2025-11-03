@@ -1,33 +1,18 @@
 sol.cpp
 solution            compile[WARN]
-0-01                sol[OK]    0.008     check[OK]        1  [Correct]               
-0-02                sol[OK]    0.008     check[OK]        1  [Correct]               
+0-01                sol[OK]    0.011     check[OK]        1  [Correct]               
+0-02                sol[OK]    0.009     check[OK]        1  [Correct]               
 0-03                sol[OK]    0.009     check[OK]        1  [Correct]               
-1-01                sol[OK]    0.019     check[OK]        1  [Correct]               
-1-02                sol[OK]    0.016     check[OK]        1  [Correct]               
-1-03                sol[OK]    0.016     check[OK]        1  [Correct]               
-1-04                sol[OK]    0.020     check[OK]        1  [Correct]               
-1-05                sol[OK]    0.016     check[OK]        1  [Correct]               
-1-06                sol[OK]    0.016     check[OK]        1  [Correct]               
-1-07                sol[OK]    0.017     check[OK]        1  [Correct]               
-1-08                sol[OK]    0.018     check[OK]        1  [Correct]               
-1-09                sol[OK]    0.016     check[OK]        1  [Correct]               
-1-10                sol[OK]    0.019     check[OK]        1  [Correct]               
-1-11                sol[OK]    0.015     check[OK]        1  [Correct]               
-1-12                sol[OK]    0.019     check[OK]        1  [Correct]               
-1-13                sol[OK]    0.019     check[OK]        1  [Correct]               
-1-14                sol[OK]    0.018     check[OK]        1  [Correct]               
-1-15                sol[OK]    0.021     check[OK]        1  [Correct]               
-1-16                sol[OK]    0.017     check[OK]        1  [Correct]               
-1-17                sol[OK]    0.017     check[OK]        1  [Correct]               
-1-18                sol[OK]    0.017     check[OK]        1  [Correct]               
-1-19                sol[OK]    0.016     check[OK]        1  [Correct]               
-1-20                sol[OK]    0.016     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.010     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.008     check[OK]        1  [Correct]               
 samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
-full                [20/20 tests]  [Correct]             [14/14 pts]    [match with expected]             1-01
+ez                  [2/62 tests]   [Correct]             [18/18 pts]    [match with expected]             1-01
+brute               [0/20 tests]
+brute2              [0/7 tests]
+full                [0/20 tests]
 
 Subtask summary
-14/14 pts
+18/18 pts
 
 Finished.
 
@@ -38,39 +23,24 @@ stdout:
 stderr:
 TODO:_English_short_name.cpp: In function ‘int main()’:
 TODO:_English_short_name.cpp:22:29: error: ‘c’ was not declared in this scope
-   22 |         for(const auto &c : c) if(c-'0' == i) ans++;
+   22 |         for(const auto &d : c) if(d-'0' == i) ans++;
       |                             ^
 
 brute2.cpp
 solution            compile[WARN]
 0-01                sol[OK]    0.009     check[OK]        1  [Correct]               
-0-02                sol[OK]    0.009     check[OK]        1  [Correct]               
-0-03                sol[OK]    0.009     check[OK]        1  [Correct]               
-1-01                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-02                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-03                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-04                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-05                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-06                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-07                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-08                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-09                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-10                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-11                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-12                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-13                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-14                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-15                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-16                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-17                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-18                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-19                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-1-20                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+0-02                sol[OK]    0.010     check[OK]        1  [Correct]               
+0-03                sol[OK]    0.010     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.008     check[OK]        1  [Correct]               
 samples             [3/3 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
-full                [20/20 tests]  [Time Limit Exceeded] [0/14 pts]     [match with expected]             1-01
+ez                  [2/62 tests]   [Correct]             [18/18 pts]    [match with expected]             1-01
+brute               [0/20 tests]
+brute2              [0/7 tests]
+full                [0/20 tests]
 
 Subtask summary
-0/14 pts
+18/18 pts
 
 Finished.
 
