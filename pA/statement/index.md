@@ -1,10 +1,10 @@
-# 遊戲
+# 打怪遊戲
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=5in]{photo.jpg}
+\caption{or PVP Boss}
+\end{figure}
 
 資訊社社員們正在一起玩一個新遊戲：
 

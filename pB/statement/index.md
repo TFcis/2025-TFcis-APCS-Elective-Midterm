@@ -1,10 +1,10 @@
 # 超水魔導術
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=5in]{photo.jpg}
+\caption{魔法棒}
+\end{figure}
 
 brinton 是一名魔法師，雖然他不能施放淨化術來淨化他在玻利維亞的食物，但身為一名合格的魔法師，他還是會施放『超大·水球術』的。
 

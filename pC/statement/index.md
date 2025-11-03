@@ -1,10 +1,10 @@
-# 小數
+# 小數點點點
 
-<!-- \begin{figure}[h]
+\begin{figure}[h]
 \centering
-\includegraphics[width=2in]{TODO.jpg}
-\caption{TODO: 圖片說明}
-\end{figure} -->
+\includegraphics[width=5in]{photo.jpg}
+\caption{如題}
+\end{figure}
 
 給 $A, B, X$
 
