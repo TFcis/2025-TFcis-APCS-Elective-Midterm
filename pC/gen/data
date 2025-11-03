@@ -3,6 +3,8 @@ manual sample-01.in
 manual sample-02.in
 
 @subtask brute
+manual manual1.in
+manual manual2.in
 gen 18 JF7AaUXC
 gen 18 Mt4vomkG
 gen 18 vWuAS2Yy
@@ -14,6 +16,8 @@ gen 18 EO57XfHV
 gen 18 qX4DD65z
 
 @subtask brute2
+manual manual1.in
+manual manual2.in
 gen 1000 kV3SCgsK
 gen 1000 F0mE0Uzf
 gen 1000 IEPshE6k
@@ -25,6 +29,8 @@ gen 1000 M1CZJzLM
 gen 1000 5e2KAotc
 
 @subtask brute3
+manual manual1.in
+manual manual2.in
 gen 1000000 mfjFwFQx
 gen 1000000 Nzw7dres
 gen 1000000 PExhlybh
@@ -36,6 +42,9 @@ gen 1000000 GIYjX9xC
 gen 1000000 whsfGEl8
 
 @subtask full
+manual manual1.in
+manual manual2.in
+manual manual3.in
 gen 5VmBoFUS
 gen 9xv6lUZb
 gen WBuYmxIu
