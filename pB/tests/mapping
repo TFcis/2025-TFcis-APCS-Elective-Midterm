@@ -15,11 +15,15 @@ samples 0-02
 7times5 1-13
 7times5 1-14
 7times5 1-15
+7times5 1-16
+7times5 1-17
 wpos 2-01
 wpos 2-02
 wpos 2-03
 wpos 2-04
 wpos 2-05
+wpos 2-06
+wpos 2-07
 full 3-01
 full 3-02
 full 3-03
@@ -35,3 +39,5 @@ full 3-12
 full 3-13
 full 3-14
 full 3-15
+full 3-16
+full 3-17
