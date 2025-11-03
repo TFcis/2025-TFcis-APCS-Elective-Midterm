@@ -19,7 +19,7 @@ int main() {
     }
     for(int i = 0; i < 4; i++) {
         int ans = 0;
-        for(const auto &d : b) if(d-'0' == i) ans++;
+        for(int j = l-1; j <= r-1; j++) if(b[j]-'A' == i) ans++;
         cout << ans << " \n"[i==3];
     }
 }
