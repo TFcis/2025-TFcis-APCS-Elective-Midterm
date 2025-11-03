@@ -24,7 +24,7 @@ $$
 \clearpage
 
 ## 輸入
-第一行輸入二正整數 $N$ $K$
+第一行輸入三正整數 $N$ $l$ $r$
 
 ## 輸出
 輸出四個非負整數 $A$ $B$ $C$ $D$，中間由空格分別，行末無空格且換行
@@ -33,7 +33,7 @@ $$
 
 ## 輸入限制
  - $1 \le N \le 10^5$
- - $1 \le l \le r \le \lvert S_N \rvert$
+ - $1 \le l \le r \le \min(10^{18}, \lvert S_N \rvert)$
 
  註: $\lvert S \rvert$ 代表著字串 $S$ 的長度
 
@@ -42,8 +42,23 @@ $$
 
 \clearpage
 
-## 範例輸入
+## 範例輸入 1
 \testfile{0-01.in}
 
-## 範例輸出
+## 範例輸出 1
 \testfile{0-01.out}
+
+## 範例輸入 2
+\testfile{0-02.in}
+
+## 範例輸出 2
+\testfile{0-02.out}
+
+## 範例輸入 3
+\testfile{0-03.in}
+
+## 範例輸出 3
+\testfile{0-03.out}
+
+## 範例解釋 3
+$S_3 =$ "B" + "A" + "A" + "C" + "D"

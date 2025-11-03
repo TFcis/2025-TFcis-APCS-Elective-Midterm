@@ -1,6 +1,6 @@
 {
     "global_validators": [
-        "validator.cpp"
+        "validator.cpp 1"
     ],
     "subtasks": {
         "samples": {
@@ -9,9 +9,27 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "ez": {
             "index": 1,
-            "score": 100,
+            "score": 18,
+            "text": "$1 \\le N \\le 4$",
+            "validators": ["validator.cpp 4"]
+        },
+        "brute": {
+            "index": 2,
+            "score": 29,
+            "text": "$1 \\le N \\le 20$",
+            "validators": ["validator.cpp 2"]
+        },
+        "brute2": {
+            "index": 3,
+            "score": 39,
+            "text": "$1 \\le L, R \\le \\min(10^6, \\lvert S \\rvert)$",
+            "validators": ["validator.cpp 3"]
+        },
+        "full": {
+            "index": 4,
+            "score": 14,
             "text": "無額外限制",
             "validators": []
         }

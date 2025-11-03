@@ -16,7 +16,7 @@ int main() {
 	vector<int> winner;
 	while(qq.size()) {
 		auto id = qq.front(); qq.pop();
-		ans += v[id];
+		ans[id] += v[id];
 		H -= v[id];
 		if(H <= 0) {
 			H = h;

@@ -1,8 +1,90 @@
-# see https://github.com/ioi-2017/tps/blob/master/docs/README.md#gendata
-# TODO
 @subtask samples
-manual example-1.in
+manual sample-1.in
+manual sample-2.in
+manual sample-3.in
+
+@subtask ez
+gen 4 z6Q7bSyy
+gen 4 Ar7wv1Oe
+gen 4 HAJiwDp1
+gen 4 RxnBF1yT
+gen 4 vEEMBn4u
+gen 4 PvH2SjhC
+gen 4 HsXBVisW
+gen 4 401LrlW7
+gen 4 ak2SxqKU
+gen 4 I3hdU6Da
+gen 4 VWjRAv8Q
+gen 4 5AHDta4c
+gen 4 vfsyp38Q
+gen 4 PooXGvuO
+gen 4 CvJvl1Wy
+gen 4 1extOY3K
+gen 4 K8pcTyRA
+gen 4 PLiE7qVK
+gen 4 OHh4Ny5d
+gen 4 aPWL2uFF
+gen 3 bz7AmkYv
+gen 3 kgaqIe4X
+gen 3 MY5moHLr
+gen 3 LwtsgdbX
+gen 3 0Im1TMKO
+gen 3 1o0TUVrd
+gen 3 QCiuBoSx
+gen 3 iEBfRoV0
+gen 3 S0HJmy9d
+gen 3 sauJcZrA
+gen 3 x2kfTcfi
+gen 3 JFahciKH
+gen 3 l2aKw96c
+gen 3 WZrpeg6Y
+gen 3 q2ZToShb
+gen 3 ln8byn14
+gen 3 sm63GMby
+gen 3 QmmM1EBO
+gen 3 J34v9YsY
+gen 3 Yp2RqQa4
+
+@subtask brute
+gen 20 Tf0GRvCW
+gen 20 wafKTDwb
+gen 20 Wz5vxEjC
+gen 20 pdFJsZZ7
+gen 20 SxWCTj5x
+gen 20 9STca84E
+gen 20 6fU8fE8r
+gen 20 Ye8KgYf8
+gen 20 aQek12Ld
+gen 20 6PLHAhGr
+gen 20 3mvVsfat
+gen 20 F17w95AR
+gen 20 PkxVzcEb
+gen 20 7Jl14N0M
+gen 20 PzQ0fPU3
+gen 20 x0znQmyw
+gen 20 chyfizc5
+gen 20 prrHIYIw
+gen 20 i1hMcR0u
+gen 20 64lEpBkK
 
 @subtask full
-gen	20
-gen	30
+gen 100000 Fv5yafY8
+gen 100000 jPCNNHnq
+gen 100000 zrgvOz3c
+gen 100000 YoUGBljy
+gen 100000 vbxFFXay
+gen 100000 NHBZ38pq
+gen 100000 Tmc2atyL
+gen 100000 i8P3VIMT
+gen 100000 qWQSF7Jk
+gen 100000 EGaOhKls
+gen 100000 NO3N5S0w
+gen 100000 jbh1jUbF
+gen 100000 2ch3VxVF
+gen 100000 byYsXLg8
+gen 100000 Yd0lt7sU
+gen 100000 NNGEHD9H
+gen 100000 YhDFUU1Y
+gen 100000 Wc5EKzwk
+gen 100000 WOJh043W
+gen 100000 oXEPyK7b
