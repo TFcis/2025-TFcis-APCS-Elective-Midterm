@@ -9,5 +9,14 @@
 			"ez": "correct",
 			"brute": "correct"
 		}
+	},
+	"brute2.cpp": {
+		"verdict": "time_limit",
+		"except": {
+			"samples": "correct",
+			"ez": "correct",
+			"brute": "correct",
+			"brute2": "correct"
+		}
 	}
 }
