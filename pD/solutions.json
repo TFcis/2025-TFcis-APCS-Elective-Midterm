@@ -2,7 +2,7 @@
 	"sol.cpp": {
 		"verdict": "model_solution"
 	},
-	"brute": {
+	"brute.cpp": {
 		"verdict": "time_limit",
 		"except": {
 			"samples": "correct",
