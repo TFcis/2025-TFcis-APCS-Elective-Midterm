@@ -26,10 +26,10 @@ signed main() {
 		if(n == 1) return {1, 0, 0, 0};
 		if(n == 2) return {0, 0, 1, 0};
 		if(k == 1) return {0, 1, 0, 0};
-		if(k <= len[n-2]+1) return F(F, n-2, k) + array<int, 4>{0, 1, 0, 0};
-		if(k == len[n-2] + 2) return F(F, n-2, k) + array<int, 4>{1, 1, 0, 0};
-		if(k <= len[n-2] + len[n-1] + 2) return F(F, n-2, len[n-2]) + F(F, n-1, k-len[n-2]) + array<int, 4>{1, 1, 0, 0};
-		return F(F, n-2, len[n-2]) + F(F, n-1, k-len[n-2]) + array<int, 4>{1, 1, 0, 1};
+		if(k <= len[n-2]+1) return F(F, n-2, k-1) + array<int, 4>{0, 1, 0, 0};
+		if(k == len[n-2] + 2) return F(F, n-2, k-2) + array<int, 4>{1, 1, 0, 0};
+		if(k <= len[n-2] + len[n-1] + 2) return F(F, n-2, len[n-2]) + F(F, n-1, k-len[n-2]-2) + array<int, 4>{1, 1, 0, 0};
+		return F(F, n-2, len[n-2]) + F(F, n-1, len[n-1]) + array<int, 4>{1, 1, 0, 1};
 	};
 	array<int, 4> ans = F(F, n, r) - F(F, n, l-1);
 	for(int i = 0; i < 4; i++) cout << ans[i] << " \n"[i==3];
