@@ -10,7 +10,7 @@
 | contest_name |  [:x:](pA/problem.json) | [:x:](pB/problem.json) | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
 | problem_label |  [:white_check_mark:](pA/problem.json) | [:white_check_mark:](pB/problem.json) | [:white_check_mark:](pC/problem.json) | [:white_check_mark:](pD/problem.json) |
 | name |  [:x:](pA/problem.json) | [:x:](pB/problem.json) | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
-| title |  [:white_check_mark:](pA/problem.json)<br>遊戲 | [:white_check_mark:](pB/problem.json)<br>超水魔導術 | [:x:](pC/problem.json) | [:white_check_mark:](pD/problem.json)<br>字串數列 |
+| title |  [:white_check_mark:](pA/problem.json)<br>遊戲 | [:white_check_mark:](pB/problem.json)<br>超水魔導術 | [:white_check_mark:](pC/problem.json)<br>小數 | [:white_check_mark:](pD/problem.json)<br>字串數列 |
 | memory_limit |  512 | 512 | 512 | 512 |
 | time_limit |  1.0 | 1.0 | 1.0 | 1.0 |
 | has_checker |  False | True | False | False |
@@ -20,7 +20,7 @@
 | subtasks.json<br>global_validators |  [:white_check_mark:](pA/subtasks.json) | [:white_check_mark:](pB/subtasks.json) | [:white_check_mark:](pC/subtasks.json) | [:white_check_mark:](pD/subtasks.json) |
 | tests | [:white_check_mark:](pA/tests) | [:white_check_mark:](pB/tests) | [:white_check_mark:](pC/tests) | [:white_check_mark:](pD/tests) |
 | statement/index.md | [:x:](pA/statement/index.md) | [:x:](pB/statement/index.md) | [:x:](pC/statement/index.md) | [:x:](pD/statement/index.md) |
-| statement/index.pdf | [:white_check_mark:](pA/statement/index.pdf) | [:white_check_mark:](pB/statement/index.pdf) | [:x:](pC/statement/index.pdf) | [:white_check_mark:](pD/statement/index.pdf) |
+| statement/index.pdf | [:white_check_mark:](pA/statement/index.pdf) | [:white_check_mark:](pB/statement/index.pdf) | [:white_check_mark:](pC/statement/index.pdf) | [:white_check_mark:](pD/statement/index.pdf) |
 
 <!-- progress end -->
 
