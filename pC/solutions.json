@@ -10,5 +10,12 @@
 			"brute2": "correct",
 			"brute3": "correct"
 		}
+	},
+	"ss.cpp": {
+		"verdict": "incorrect",
+		"except": {
+			"samples": "correct",
+			"brute": "correct"
+		}
 	}
 }

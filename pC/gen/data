@@ -3,17 +3,25 @@ manual sample-01.in
 manual sample-02.in
 
 @subtask brute
-manual manual1.in
-manual manual2.in
-gen 18 JF7AaUXC
-gen 18 Mt4vomkG
-gen 18 vWuAS2Yy
-gen 18 bAqZG7Ds
-gen 18 pq6X6j4V
-gen 18 Ji5BSDNr
-gen 18 FgudZqDl
-gen 18 EO57XfHV
-gen 18 qX4DD65z
+gen2 8cufo905
+gen2 nf4I1exZ
+gen2 M3a3dMTF
+gen2 mxNEzX5k
+gen2 TRxTuBJ5
+gen2 zU6m3qeP
+gen2 CX5ryGjR
+gen2 iukT2PaY
+gen2 8ERaeVG2
+gen2 aXKfFu3T
+gen2 a1i7aYNh
+gen2 19a6Hq15
+gen2 PaaGnzVm
+gen2 54CnZb0h
+gen2 RNvWyt4t
+gen2 QiInxnuh
+gen2 CdbOglcR
+gen2 TMaWBS54
+gen2 MWPcLSfj
 
 @subtask brute2
 manual manual1.in

@@ -11,13 +11,13 @@
         },
         "brute": {
             "index": 1,
-            "score": 8,
-            "text": "$1 \\le X \\le 18$",
-            "validators": ["validator.cpp 18"]
+            "score": 12,
+            "text": "$保證一定有解，且答案 $\\le 10$",
+            "validators": []
         },
         "brute2": {
             "index": 2,
-            "score": 23,
+            "score": 19,
             "text": "$1 \\le X \\le 10^3$",
             "validators": ["validator.cpp 1000"]
         },
