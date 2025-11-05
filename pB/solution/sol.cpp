@@ -14,7 +14,7 @@ int main() {
 	vector<vector<int> > v(n+1, vector<int> (m+1));
 	for(int i = 1; i <= n; i++) for(int j = 1; j <= m; j++)
 		cin >> v[i][j];
-	if(n < 7 && m < 5) {
+	if(n < 7 || m < 5) {
 		cout << "GotoWC\n";
 		return 0;
 	}
