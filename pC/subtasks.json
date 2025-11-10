@@ -12,7 +12,7 @@
         "brute": {
             "index": 1,
             "score": 12,
-            "text": "$保證一定有解，且答案 $\\le 10$",
+            "text": "保證一定有解，且答案 $\\le 10$",
             "validators": []
         },
         "brute2": {
